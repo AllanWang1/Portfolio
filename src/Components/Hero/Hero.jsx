@@ -62,11 +62,6 @@ const Hero = () => {
             Connect with me
           </a>
         </div>
-        <div className="hero-resume">
-          <a href="/Portfolio/CSResume.pdf" target="_blank">
-            My Resume
-          </a>
-        </div>
       </div>
     </div>
   );
